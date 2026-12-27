@@ -37,8 +37,8 @@ label{display:block;font-size:12px;color:var(--muted);margin:11px 0 5px}input,se
 <section class="page" id="training">
  <div class="card"><h2>Trainingstagebuch 🏋️</h2>
   <label>Trainingsart</label><select id="wtype"><option>Ganzkörper A</option><option>Ganzkörper B</option><option>Oberkörper</option><option>Unterkörper</option><option>Ausdauer</option><option>Sonstiges</option></select>
-  <label>Übung / Gerät</label><input id="wexercise" placeholder="z. B. Brustpresse">
-  <div class="row"><div><label>Gewicht (kg)</label><input id="wkg" type="number" min="0" step=".5" placeholder="30"></div><div><label>Sätze</label><input id="wsets" type="number" min="1" placeholder="3"></div><div><label>Wiederholungen</label><input id="wreps" type="number" min="1" placeholder="12"></div></div>
+  <label>Übung / Gerät</label><input id="wexercise" placeholder="z. B. Brustpresse
+  <div class="row"><div><label>Gewicht (kg)</label><input id="wkg" type="number" min="0" step=".5" placeholder="30"></div><div><label>Sätze</label></div><input id="wsets" type="number" min="1" value="3" placeholder="3"><div><label>Wiederholungen</label><input id="wreps" type="number" min="1" placeholder="12"></div></div>
   <div class="row"><div><label>Dauer (Min.)</label><input id="wduration" type="number" min="1" placeholder="50"></div><div><label>Befinden</label><select id="wfeeling"><option>Gut</option><option>Mittelmäßig</option><option>Erschöpft</option><option>Sehr gut</option></select></div></div>
   <label>Notiz (optional)</label><textarea id="wnote" rows="2" placeholder="z. B. Technik, Pausen, Besonderheiten"></textarea>
   <button class="primary" id="addworkout">Training speichern</button>
